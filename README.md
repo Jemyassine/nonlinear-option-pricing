@@ -18,30 +18,6 @@ The main topics covered are:
 * Bermudan-Asian option pricing
 * Regression-based estimation of conditional expectations
 
-## Repository Structure
-
-```text
-nonlinear-option-pricing/
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-│
-├── notebooks/
-│   ├── 01_longstaff_schwartz.ipynb
-│   ├── 02_dual_upper_bound.ipynb
-│   └── 03_bermudan_asian_call.ipynb
-│
-├── results/
-│   ├── figures/
-│   └── tables/
-│
-├── docs/
-│   └── personal_notes.md
-│
-└── report/
-    └── report.pdf
-```
 
 ## Notebooks
 
